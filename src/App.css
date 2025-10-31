@@ -1,0 +1,132 @@
+/* ========== RESET & CƠ BẢN ========== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe, #81ecec);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ========== FORM CONTAINER ========== */
+.form-wrapper {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  padding: 2.5rem 2rem;
+  width: 420px;
+  transition: all 0.3s ease;
+}
+
+.form-wrapper:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ========== TIÊU ĐỀ ========== */
+.form-wrapper h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #2d3436;
+  margin-bottom: 1.8rem;
+  letter-spacing: 1px;
+}
+
+/* ========== LABEL ========== */
+label {
+  font-weight: 600;
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+/* ========== INPUT / TEXTAREA ========== */
+input,
+textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  font-size: 1rem;
+  border: 1.8px solid #dcdde1;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s ease;
+  background-color: #f9fbfd;
+  color: #2f3640;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #0984e3;
+  box-shadow: 0 0 8px rgba(9, 132, 227, 0.4);
+  background-color: #fff;
+}
+
+/* ========== TRẠNG THÁI LỖI ========== */
+.custom-input-error input,
+.custom-input-error textarea {
+  border-color: #e74c3c;
+  box-shadow: 0 0 6px rgba(231, 76, 60, 0.6);
+}
+
+.custom-input-error label {
+  color: #e74c3c;
+}
+
+/* ========== THÔNG BÁO LỖI ========== */
+.error {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+}
+
+/* ========== KHOẢNG CÁCH GIỮA INPUT ========== */
+.custom-input {
+  margin-bottom: 1.5rem;
+}
+
+/* ========== INPUT FILE ========== */
+input[type="file"] {
+  background-color: #fff;
+  border: 2px dashed #74b9ff;
+  cursor: pointer;
+  padding: 0.8rem;
+  color: #2d3436;
+}
+
+input[type="file"]:hover {
+  border-color: #0984e3;
+}
+
+/* ========== NÚT GỬI ========== */
+button {
+  width: 100%;
+  background: linear-gradient(135deg, #0984e3, #6c5ce7);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1.05rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(9, 132, 227, 0.3);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  box-shadow: 0 6px 16px rgba(9, 132, 227, 0.4);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
